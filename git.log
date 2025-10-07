@@ -1,0 +1,14 @@
+00001: init: Vite React + TypeScript scaffold
+00002: feat: add base layout and CameraView component (webcam preview)
+00003: feat: add OpenCV.js loader and grayscale pipeline
+00004: feat: move CV processing to WebWorker; add Canny demo
+00005: feat: add ORB feature detection visualization
+00006: feat: add reference-image feature matching (BFMatcher)
+00007: feat: compute homography and render AR image overlay
+00008: feat: add UI controls, FPS meter and parameter bindings
+00009: feat: add screenshot & GIF export utilities
+00010: test: add Vitest unit tests for utilities
+00011: ci: add GitHub Actions workflow (build + test)
+00012: perf: implement OffscreenCanvas & transfer optimization
+00013: docs: add README, screenshots/GIFs, deployment instructions
+
